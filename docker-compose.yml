@@ -23,7 +23,7 @@ services:
       DB_USER: user
       DB_PASS: password
     ports:
-      - "8081:8080"
+      - "8082:8080"
     depends_on:
       db:
         condition: service_healthy
